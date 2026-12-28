@@ -1,80 +1,32 @@
-<h1 align="center">hey there 👋 I am CK</h1>
+# Hey, I’m CK 👋
 
-###
+I’m from Malaysia. I build web apps and developer tools, mostly in **Go** and **TypeScript**.
 
-<p align="left">I'm CK from Malaysia <br><br>- 🔭 I’m working as Web Developer<br>- 📚 I'm currently learning ... I think this is a long journey of learning everything in this field...<br>- ⚡ In my free time I I do leetcode bruh</p>
+Lately I’ve been curious about what happens between typing a prompt and seeing a diff. So I built [**GoCode**](https://github.com/ckyong826/gocode), a terminal coding agent written in Go. By default, it can search your repo on its own and asks before editing files or running commands.
 
-###
+[![How I Built a Coding Harness from Scratch — GoCode’s pixel mascot beside a vintage terminal pulled apart to reveal its circuitry](https://raw.githubusercontent.com/ckyong826/creative-poster-director/0f4c789a984c7bab4784f417b98ef4faee417ff1/showcase/gocode.jpg)](https://www.linkedin.com/pulse/experience-sharing-how-build-coding-harness-like-claude-kee-yong-yuykc/)
 
- ![Leetcode Stats](https://leetcard.jacoblin.cool/ckyong826?ext=heatmap)
+**[Read the build story](https://www.linkedin.com/pulse/experience-sharing-how-build-coding-harness-like-claude-kee-yong-yuykc/)** · **[Watch the 30-second demo](https://github.com/ckyong826/product-motion-director#gocode-launch-film)** · **[Explore the code](https://github.com/ckyong826/gocode)**
 
-###
+I also built two agent skills to show how GoCode works. [Creative Poster Director](https://github.com/ckyong826/creative-poster-director) turns an article into a cover like the one above. [Product Motion Director](https://github.com/ckyong826/product-motion-director) turns a workflow into an editable launch film.
 
-<h3 align="left">🛠 Language and tools</h3>
+## Other projects
 
-<br clear="both">
+| Project | What I built |
+| --- | --- |
+| [**Own Your Code**](https://github.com/ckyong826/own-your-code) | An agent skill that helps you reason through a change by writing pseudocode before implementation or reconstructing it during PR review. |
+| [**SupplierFlow**](https://github.com/ckyong826/Supplier-Flow-RAG) | A RAG demo that answers supplier questions with citations. I use a synthetic catalogue to test when it should say “I don’t know.” |
+| [**Swap N Go**](https://github.com/ckyong826/Swap-N-Go) | My final-year e-wallet prototype. I used React Native, Go and Kafka to explore payments with a ringgit-pegged token on the Sui testnet. |
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" height="40" alt="dart logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40" alt="csharp logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
-</div>
+## What I’m studying
 
-###
+What if a payment goes through but the response never arrives? Can the client retry without charging someone twice? I work through questions like these in my [system design notes](https://github.com/ckyong826/System-Design-Practice).
 
-<br clear="both">
+<details>
+<summary>LeetCode practice</summary>
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="40" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="40" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="40" alt="sqlite logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" height="40" alt="flask logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" height="40" alt="redux logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="40" alt="express logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-</div>
+[Browse my solutions](https://github.com/ckyong826/Leetcode-Practice)
 
-###
+![CK’s LeetCode stats and activity over the last 52 weeks](https://leetcard.jacoblin.cool/ckyong826?ext=heatmap)
 
-<br clear="both">
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="40" alt="flutter logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="40" alt="firebase logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="figma logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="40" alt="pandas logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="40" alt="numpy logo"  />
-</div>
-
-
-
+</details>
